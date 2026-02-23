@@ -1,0 +1,4 @@
+# Populated per task by TooLoo Swarm.
+# This file is intentionally minimal — add task-specific deps here.
+pytest>=8.0
+pytest-timeout>=2.3
